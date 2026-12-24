@@ -1,0 +1,6 @@
+BasedOnStyle: LLVM
+ColumnLimit: 112
+IndentWidth: 4
+ObjCBlockIndentWidth: 4
+PointerAlignment: Left
+SortIncludes: Never

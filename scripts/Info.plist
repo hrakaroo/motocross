@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>REDLINE</string>
+<key>CFBundleExecutable</key><string>REDLINE</string>
+<key>CFBundleIdentifier</key><string>com.example.redline</string>
+<key>CFBundleIconFile</key><string>REDLINE.icns</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>2</string>
+<key>CFBundleShortVersionString</key><string>0.1</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+</dict></plist>
